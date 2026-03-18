@@ -205,3 +205,9 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+it_IT-riccardo-x_low.onnx
+it_IT-riccardo-x_low.onnx.json
+
+testo.txt
+voce_bot.wav
